@@ -304,3 +304,39 @@ No price, no count, no rating, no sunset time.
 says them: that the crew will stage anything for a proposal, and that a
 photographer may come aboard a ticketed cruise. It tells the reader to ask.
 If the owner has a standing answer to either, add it before publishing.
+
+## Added 29 November 2026: where a day charter goes
+
+`wave-break-island-and-beyond-where-a-day-on-the-broadwater-takes-you` is for
+the person who has decided on a boat and has not thought about the route: the
+swim stop at Wave Break Island, Sovereign Islands, Sanctuary Cove, Jumpinpin,
+the longer runs into Moreton Bay, and how a route is settled. It links to
+`/private-yacht-charter` and `/luxury-broadwater-cruise` in its second
+paragraph and again at the end.
+
+Why this topic. None of the live articles covers where a charter goes; the one
+route article is about the sunset cruise. In the 11 November Search Console
+pull "boat charters to wavebreak island" reached the homepage at position 16.6
+on 5 impressions, and no money page holds a destination query.
+
+Head terms checked from the same 11 November pull, because Search Console
+still could not be read on 29 November (Windsor has paused every read on its
+Free plan): none of the money pages' head queries appears in the title, H1 or
+slug.
+
+Its facts: the destinations list, the three hour swim stop at Wave Break
+Island, the evening route, calm protected water, the skipper setting the
+route, the offshore caveat, bars, catering and the no external food or drink
+rule from `lib/faqs.ts`; Mermaid Spirit's water equipment and both guest
+capacities from `lib/vessels.ts`. The geography was read at source on 29
+November: the Broadwater as a shallow estuary behind South Stradbroke Island,
+Jumpinpin as the channel between North and South Stradbroke, Sovereign Islands
+within Paradise Point, Sanctuary Cove at Hope Island near the Coomera River
+mouth. No price, no travel time, no count, no rating.
+
+**Two things the article deliberately leaves thin**, because no source could
+be read for them: what Wave Break Island is beyond a swim stop, and where the
+Scottish Prince wreck lies. The article names the wreck as a place to ask
+about and says nothing else. **One for the owner:** the site lists water
+equipment for Mermaid Spirit only, so the article tells the reader to ask what
+is available on Sun Goddess. If she carries any, add it before publishing.
