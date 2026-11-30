@@ -34,7 +34,7 @@ const ALL_CHARTER_PRODUCTS: Product[] = [
   { id: 'private-charter',    label: 'Private Yacht Charter',        sub: 'Tailored experiences',    href: '/private-yacht-charter' },
   { id: 'corporate-charter',  label: 'Corporate Charter',            sub: 'Team & client events',    href: '/corporate-yacht-charter' },
   { id: 'wedding-charter',    label: 'Wedding Yacht Charter',        sub: 'Celebrate in style',      href: '/wedding-yacht-charter' },
-  { id: 'buffet-dinner-lunch',label: 'Buffet Dinner & Lunch Cruise', sub: 'Flavours of Australia',   href: '/buffet-dinner-and-lunch-cruise', dining: true },
+  { id: 'buffet-dinner-lunch',label: 'Buffet Dinner & Lunch Cruise', sub: 'Flavours of Australia',   href: '/buffet-dinner-and-lunch-cruise' },
   { id: 'catering',           label: 'Catering & Menus',             sub: 'Menus & packages',        href: '/yacht-charter-menus' },
 ];
 

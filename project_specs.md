@@ -1441,3 +1441,21 @@ Pemilik situs meminta titik keberangkatan "Marine Stadium Jetty & Pontoon, Main 
 **Tidak disentuh:** `CampaignSkyToSea.tsx` (alamat 74 Seaworld Drive itu milik helikopter, bukan kapal).
 
 **Selesai bila:** nol sisa "Marine Stadium", "Doug Jennings" dan pin/link lama di kode; `npm run build` lolos; halaman cruise menampilkan pin Sea World Drive.
+
+---
+
+## Tampilkan lagi link Buffet Dinner & Lunch Cruise di menu, Desember 2026 — 30 November 2026
+
+**Status: DISETUJUI pemilik situs (30 Nov 2026), tanpa saklar baru. Dimatikan lagi manual atas permintaan pemilik pada 20 Desember 2026.**
+
+Sejak PR #46, halaman `/buffet-dinner-and-lunch-cruise` menjual dinner Sabtu 12 dan Sabtu 19 Desember 2026 (lunch tetap "Currently unavailable"). Link ke halaman itu masih disembunyikan oleh `DINING_CRUISES_AVAILABLE = false`. Pemilik situs ingin link halaman buffet saja muncul lagi; dua halaman Chef's Table tetap tersembunyi.
+
+**Yang diubah:**
+1. `lib/products.ts`: tanda `dining: true` dihapus dari produk `buffet-dinner-lunch`, jadi produk itu tidak lagi ikut disembunyikan. Link muncul di dropdown "Charters" di menu atas, hasil pencarian di hero, pilihan "Related products" di admin, dan sidebar artikel.
+2. `components/YachtPageMermaidSpirit.tsx`: kartu "Dining Cruises" (menuju halaman buffet) selalu tampil.
+
+**Tidak diubah:** dua halaman Chef's Table, footer (memang tidak punya link buffet), `DINING_CRUISES_AVAILABLE`, isi halaman buffet dari #46.
+
+**Mematikan lagi (20 Des):** kembalikan `dining: true` pada `buffet-dinner-lunch` dan syarat `DINING_CRUISES_AVAILABLE` pada kartu "Dining Cruises".
+
+**Selesai bila:** `npm run build` lolos; di dev server link "Buffet Dinner & Lunch Cruise" muncul di dropdown Charters dan di halaman Mermaid Spirit, link Chef's Table tetap tidak muncul, tidak ada error di console.
