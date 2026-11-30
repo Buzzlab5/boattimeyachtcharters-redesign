@@ -6,7 +6,9 @@ import RatingStars from './site/RatingStars';
 import FaqEnquiry from './site/FaqEnquiry';
 import DepartureLocation from './site/DepartureLocation';
 import DiningUnavailableNotice from './DiningUnavailableNotice';
+import DiningDatesNotice from './DiningDatesNotice';
 import { DINING_CRUISES_AVAILABLE } from '@/lib/products';
+import { formatSailingDates, type DinnerSailing } from '@/lib/dining-sessions';
 import { CruiseHero, CruiseGallery, CruiseItinerary } from './CruiseSections';
 import type { ReactNode } from 'react';
 
@@ -153,7 +155,9 @@ const ITINERARY_INTRO: ReactNode = (
   </div>
 );
 
-const ITINERARY = [
+// `dinnerDates` is e.g. "Saturday 12 and Saturday 19 December", or null when
+// no dated dinner sailing is ahead (lib/dining-sessions.ts).
+const itinerary = (dinnerDates: string | null) => [
   {
     title: 'Schedule',
     content: (
@@ -166,21 +170,19 @@ const ITINERARY = [
         }}
       >
         <div style={{ ...GL, marginBottom: 10 }}>Buffet Dinner Cruise</div>
+        {dinnerDates && <p style={{ marginBottom: 4 }}>{dinnerDates}</p>}
         <p style={{ marginBottom: 16 }}>
           Boarding 5:30 PM &middot; Departure 6:00 PM &middot; Return 8:00 PM
         </p>
         <div style={{ ...GL, marginBottom: 10 }}>
           Flavours of Australia Lunch Cruise
         </div>
-        <p style={{ marginBottom: 4 }}>Commencing 3 October</p>
+        <p style={{ marginBottom: 4 }}>Currently unavailable</p>
         <p style={{ marginBottom: 16 }}>
           Boarding 11:30 AM &middot; Departure 12:00 PM &middot; Return 2:00 PM
         </p>
-        <p style={{ marginBottom: 12 }}>
+        <p>
           Departs from Marina Mirage Seaworld Drive, Main Beach, Gold Coast.
-        </p>
-        <p style={{ color: 'rgba(245,240,232,0.5)' }}>
-          Operational Fridays, Saturdays and Sundays only.
         </p>
       </div>
     ),
@@ -292,7 +294,14 @@ const ITINERARY = [
 
 // ── Page ──────────────────────────────────────────────────────────────────────
 
-export default function DiningCruisePage() {
+export default function DiningCruisePage({
+  dinnerDates = [],
+}: {
+  /** Dated dinner sailings still ahead, worked out on the server by the route. */
+  dinnerDates?: DinnerSailing[];
+}) {
+  const datesLong = formatSailingDates(dinnerDates);
+  const datesShort = formatSailingDates(dinnerDates, { weekday: false });
   return (
     <>
       <Script
@@ -302,16 +311,22 @@ export default function DiningCruisePage() {
       <SiteShell>
         {/* 1 ── HERO */}
         <CruiseHero
-          notice={DINING_CRUISES_AVAILABLE ? undefined : <DiningUnavailableNotice />}
+          notice={
+            datesLong ? (
+              <DiningDatesNotice dates={datesLong} />
+            ) : DINING_CRUISES_AVAILABLE ? undefined : (
+              <DiningUnavailableNotice />
+            )
+          }
           eyebrow="Cruise Tickets · Dinner & Lunch Cruise"
           title="Buffet Dinner & Lunch"
           titleAccent="Flavours of Australia"
           image="/sunset-boat.jpg"
           stats={[
-            { label: 'Commences', value: '3 October 2026' },
+            ...(datesShort ? [{ label: 'Dinner dates', value: datesShort }] : []),
             { label: 'Adults from', value: '$99' },
             { label: 'Dinner departs', value: '6:00 PM' },
-            { label: 'Lunch departs', value: '12:00 PM' },
+            { label: 'Lunch', value: 'Unavailable' },
           ]}
           bookingUrl="#book"
         />
@@ -354,12 +369,10 @@ export default function DiningCruisePage() {
                 marginRight: 'auto',
               }}
             >
-              Join us for a family-friendly dining experience on the Gold Coast.
-              Step aboard the Mermaid Spirit and choose your session — a
-              sun-drenched Lunch Cruise commencing 3 October, or a golden-hour
-              Buffet Dinner Cruise running year-round. Both feature an
-              impressive range of buffet-style Australian dishes for all ages
-              and tastes.
+              Join us for a family-friendly dining experience on the Gold Coast.{' '}
+              {datesLong
+                ? `Step aboard the Mermaid Spirit for a golden-hour Buffet Dinner Cruise on ${datesLong}, with an impressive range of buffet-style Australian dishes for all ages and tastes. The lunch cruise is currently unavailable.`
+                : 'Step aboard the Mermaid Spirit for a golden-hour Buffet Dinner Cruise or a sun-drenched Lunch Cruise. Both feature an impressive range of buffet-style Australian dishes for all ages and tastes.'}
             </p>
 
             {/* Two-column schedule */}
@@ -377,6 +390,7 @@ export default function DiningCruisePage() {
                 {
                   label: 'Buffet Dinner Cruise',
                   lines: [
+                    ...(datesLong ? [`Dates: ${datesLong}`] : []),
                     'Boarding: 5:30 PM',
                     'Departure: 6:00 PM',
                     'Return: 8:00 PM',
@@ -385,7 +399,7 @@ export default function DiningCruisePage() {
                 {
                   label: 'Flavours of Australia Lunch Cruise',
                   lines: [
-                    'Commencing: 3 October',
+                    'Currently unavailable',
                     'Boarding: 11:30 AM',
                     'Departure: 12:00 PM',
                     'Return: 2:00 PM',
@@ -1153,7 +1167,7 @@ export default function DiningCruisePage() {
         </section>
 
         {/* 8 ── DETAILS & ITINERARY */}
-        <CruiseItinerary items={ITINERARY} intro={ITINERARY_INTRO} />
+        <CruiseItinerary items={itinerary(datesLong)} intro={ITINERARY_INTRO} />
 
         <DepartureLocation />
 
@@ -1202,8 +1216,8 @@ export default function DiningCruisePage() {
                   margin: '0 auto',
                 }}
               >
-                Fridays, Saturdays, and Sundays year-round. Instant confirmation
-                — cancel up to 24 hours before for a full refund.
+                {datesLong ? `${datesLong}, 6:00 PM to 8:00 PM. ` : ''}Instant
+                confirmation. Cancel up to 24 hours before for a full refund.
               </p>
             </div>
 

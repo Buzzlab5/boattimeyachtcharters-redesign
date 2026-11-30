@@ -2,8 +2,14 @@ import type { Metadata } from 'next';
 import DiningCruisePage from '@/components/CruisePageDiningCruise';
 import JsonLd from '@/components/JsonLd';
 import { boatTripSchema, breadcrumbSchema } from '@/lib/schema';
+import { upcomingDinnerSailings } from '@/lib/dining-sessions';
 
 const PATH = '/buffet-dinner-and-lunch-cruise';
+
+// Re-render at most hourly, so a dated dinner sailing drops off the page by
+// itself once its day has passed (lib/dining-sessions.ts). Without this the
+// page is built once and would keep showing a past date until the next deploy.
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: 'Gold Coast Buffet Dinner & Lunch Cruise',
@@ -13,6 +19,7 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
+  const dinnerDates = upcomingDinnerSailings();
   return (
     <>
       <JsonLd
@@ -28,7 +35,7 @@ export default function Page() {
           breadcrumbSchema([{ name: 'Buffet Dinner & Lunch Cruise', path: PATH }]),
         ]}
       />
-      <DiningCruisePage />
+      <DiningCruisePage dinnerDates={dinnerDates} />
     </>
   );
 }
