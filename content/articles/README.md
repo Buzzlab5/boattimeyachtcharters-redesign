@@ -340,3 +340,31 @@ Scottish Prince wreck lies. The article names the wreck as a place to ask
 about and says nothing else. **One for the owner:** the site lists water
 equipment for Mermaid Spirit only, so the article tells the reader to ask what
 is available on Sun Goddess. If she carries any, add it before publishing.
+
+## Added 1 December 2026: what the weather means for a day on the water
+
+`rain-wind-and-the-broadwater-what-the-weather-means-for-your-day-on-the-water`
+is for the host or ticket holder watching the forecast. None of the 51 live
+articles answers "what if it rains" across both the charter and the sunset
+cruise, and the answer currently sits in three separate FAQ blocks and a
+terms page.
+
+Head terms checked from the 11 November Search Console pull, because Search
+Console still could not be read on 1 December (Windsor has paused every read
+on its Free plan): none of the money pages' head queries appears in the title,
+H1 or slug. It links to `/private-yacht-charter` and
+`/luxury-broadwater-cruise` in paragraph two.
+
+Its facts: covered decks and interior spaces, calm protected water, the
+offshore caveat, the skipper reading the day and the seasickness advice from
+`lib/faqs.ts`; Sun Goddess's indoor lounge, foredeck and sun deck from
+`lib/vessels.ts`; the operator cancellation, client cancellation, change and
+late arrival wording from `app/terms-and-conditions/page.tsx`; the sunset
+cruise's two air-conditioned decks and its ticket terms (final once confirmed,
+alternative date, credit or refund at management discretion on an operator
+cancellation, reseller terms) from Rezdy `P4APMF`, read on 1 December. No
+price, no percentage, no weather statistic, no rating.
+
+**One for the owner:** the article repeats the ticket terms as Rezdy holds
+them. If the refund practice on a weather cancellation is more generous than
+"at management discretion", say so before publishing.
