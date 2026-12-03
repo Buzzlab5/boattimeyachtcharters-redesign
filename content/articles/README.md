@@ -368,3 +368,33 @@ price, no percentage, no weather statistic, no rating.
 **One for the owner:** the article repeats the ticket terms as Rezdy holds
 them. If the refund practice on a weather cancellation is more generous than
 "at management discretion", say so before publishing.
+
+## Added 3 December 2026: bringing a guest who finds steps hard
+
+`bringing-less-mobile-guests-on-a-boat-what-to-check-before-you-book` is for
+the host with a grandparent or a less mobile guest on the list. None of the
+live articles answers it, and the honest answer (not wheelchair accessible, a
+step up from the marina, a week of notice for an exception) sits in one
+homepage FAQ.
+
+Head terms checked from the 11 November Search Console pull, because Search
+Console still could not be read on 3 December (Windsor has paused every read
+on its Free plan): none of the money pages' head queries appears in the title,
+H1 or slug. It links to `/private-yacht-charter` and
+`/luxury-broadwater-cruise` in paragraph two.
+
+Its facts: the accessibility answer, the week of notice, the electric
+wheelchair rule, the departure point and the protected water wording from
+`lib/faqs.ts`; the deck layouts of both vessels from `lib/vessels.ts`; the
+sunset cruise's air-conditioned decks from `components/CruisePageBroadwater.tsx`.
+No price, no count, no rating, and no promise that any particular guest can
+board.
+
+**Two for the owner.** The homepage FAQ says the charters are "currently not
+wheelchair accessible" while the corporate page FAQ says "We welcome guests
+with limited mobility". Both can be true, and a reader who sees only the
+second may expect more than the first allows, so the article follows the
+stricter wording. And the article tells the reader to ask where the toilets
+are in relation to their deck, because no source here says. If one deck is
+the right answer for a less mobile guest on each vessel, add it before
+publishing.
