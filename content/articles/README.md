@@ -398,3 +398,41 @@ stricter wording. And the article tells the reader to ask where the toilets
 are in relation to their deck, because no source here says. If one deck is
 the right answer for a less mobile guest on each vessel, add it before
 publishing.
+
+## Added 15 December 2026: a bucks party planning guide
+
+`planning-a-bucks-party-on-the-water-an-organisers-guide` is for whoever has
+been handed the bucks. The live hens guide has no bucks counterpart, and
+none of the 58 articles in `sitemap.xml` (read 15 December) answers a bucks
+question. Keyword Planner (13 October, AU) returned a small bucks cluster
+("bucks party boat gold coast", "gold coast bucks party cruise", "gold coast
+bucks cruise") that no page on this site is built for.
+
+It is written to differ from the hens guide rather than repeat it: the active
+day and Mermaid Spirit's water equipment lead, and the rules the two share
+(no outside food or drink, boarding, transport) are kept short with links to
+the food and drink, group size and weather guides.
+
+Head terms: Search Console could not be read on 15 December (Windsor has
+paused every read on its Free plan, the eighth run running), so the check
+used the 11 November pull. None of the money pages' head queries appears in
+the title, H1 or slug, and the words "boat party" are kept out of all three.
+It links to `/private-yacht-charter` and `/luxury-broadwater-cruise` in
+paragraph two and again at the end.
+
+Its facts: capacities, bars, Bose sound, Mermaid Spirit's jet skis, paddle
+boards, scuba gear, stinger-proof pool, DJ deck and sky deck from
+`lib/vessels.ts`; the day and evening starting points, swim stop, evening
+route, catering partners, no external food or drink, departure point, drive
+times, parking, maxi taxis and the accessibility answer from `lib/faqs.ts`;
+the sunset cruise's 150 minutes and its Saturday and Sunday 17:00 sailings
+from Rezdy `P4APMF`, read 15 December (14 sessions to 31 January, all 17:00).
+No price, no count, no rating.
+
+**Three for the owner before this is published.** Whether Boat Time takes
+bucks groups at all, and on what terms: no page on this site says either way,
+and if there is a deposit, a conduct rule or a minimum spend for these
+groups, the article should say so. How the jet skis are run when a bar is
+open: the article tells the reader to ask rather than promising they can be
+used. And whether Sun Goddess carries any water equipment, carried from the
+29 November note.
