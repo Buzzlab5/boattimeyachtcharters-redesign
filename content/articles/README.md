@@ -403,7 +403,7 @@ publishing.
 
 `planning-a-bucks-party-on-the-water-an-organisers-guide` is for whoever has
 been handed the bucks. The live hens guide has no bucks counterpart, and
-none of the 58 articles in `sitemap.xml` (read 15 December) answers a bucks
+none of the 57 articles in `sitemap.xml` (read 15 December) answers a bucks
 question. Keyword Planner (13 October, AU) returned a small bucks cluster
 ("bucks party boat gold coast", "gold coast bucks party cruise", "gold coast
 bucks cruise") that no page on this site is built for.
