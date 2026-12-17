@@ -436,3 +436,35 @@ groups, the article should say so. How the jet skis are run when a bar is
 open: the article tells the reader to ask rather than promising they can be
 used. And whether Sun Goddess carries any water equipment, carried from the
 29 November note.
+
+## Added 17 December 2026: a run sheet for a party on the water
+
+`a-run-sheet-for-a-party-on-the-water-planning-the-hours` is for the host who
+has a date and a boat and now has to fill the hours. The occasion guides say
+what to decide; none of the live articles says how long to book or what order
+the day runs in.
+
+Head terms: Search Console could not be read on 17 December (Windsor has
+paused every read on its Free plan), so the check used the 11 November pull.
+None of the money pages' queries appears in the title, H1 or slug. It links to
+`/private-yacht-charter` and `/corporate-yacht-charter` in paragraph two.
+
+Its facts: the 12pm island day with a four hour minimum and the 5pm evening
+with three hours, from the package copy on the private and corporate charter
+pages; late arrivals, written change requests and variable return times from
+`app/terms-and-conditions/page.tsx`; screens and audio, the departure point and
+maxi taxis from `lib/faqs.ts`; the three week deadline from the menu, as used
+in the food and drink guide; the sunset cruise's days, time and length from
+Rezdy `P4APMF`, read 17 December. The two sample run sheets are planning
+examples and the article says so. No price, no count, no rating.
+
+**Two for the owner before this is published.** The package copy gives the
+midday day a four hour minimum, while the private charter FAQ describes a
+three hour day charter with a swim stop. The article follows the package copy;
+say which is current. And check that the two sample run sheets match how the
+crew would run those hours.
+
+**Considered and dropped: a guide to an overnight stay on Mermaid Spirit.** The
+wedding page says "Overnight Currently Unavailable", while the private and
+corporate charter pages, the vessel page and four live articles still offer 22
+overnight guests. That needs one answer from the owner first.

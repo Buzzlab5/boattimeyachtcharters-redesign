@@ -1,0 +1,42 @@
+-- Draft article for the Boattime posts table.
+-- Generated from a-run-sheet-for-a-party-on-the-water-planning-the-hours.md by build_sql.py. content is HTML, which is what
+-- the article page renders. published = false: nothing goes live until
+-- someone ticks Published in /admin.
+-- Safe to run twice: on conflict (slug) do nothing.
+
+insert into posts (
+  slug,
+  title,
+  meta_title,
+  meta_description,
+  focus_keyword,
+  excerpt,
+  author,
+  reading_time,
+  published,
+  image_url,
+  image_alt,
+  canonical_url,
+  content,
+  categories,
+  tags,
+  schema_types
+) values (
+  'a-run-sheet-for-a-party-on-the-water-planning-the-hours',
+  'A Run Sheet for a Party on the Water: Planning the Hours',
+  'A Run Sheet for a Party on the Water: Planning the Hours',
+  'How long to book, when to serve the food, where the speeches go and how to finish. A simple run sheet for a three or four hour charter.',
+  'charter run sheet',
+  'A party on the water has a fixed start and a fixed finish. Here is how to use the hours between them, with two sample run sheets you can copy.',
+  'Boattime Yacht Charters',
+  5,
+  false,
+  '/private-charter.jpeg',
+  'Sun Goddess under way on the Gold Coast Broadwater on a clear day',
+  'https://www.boattimeyachtcharters.com/boattime-news/a-run-sheet-for-a-party-on-the-water-planning-the-hours',
+  '<p>In a hall, a party that runs late just runs late. On a boat, the hours are the event: you leave at one time, you come back at another, and everything you want to happen has to fit between the two. That sounds strict. In practice it makes the day easier to plan, because there are only a few decisions to make.</p><p>If you are still choosing a vessel, start with <a href="/private-yacht-charter">private yacht charter on the Gold Coast</a>, or <a href="/corporate-yacht-charter">corporate yacht charter</a> for a work event. If you have a date and a boat in mind, this is how to fill the time.</p><h2>1. Choose the hours around the plan</h2><p>Work out what has to happen on board, then ask for the hours that hold it. Boattime''s two standard starting points show the difference:</p><ul><li><p><strong>A midday island day</strong> leaves at 12pm and has a minimum run time of four hours. It needs them: there is a cruise out, a swim, a barbecue buffet and a cruise home.</p></li><li><p><strong>An evening of cocktails and canapés</strong> leaves at 5pm and runs for three hours. There is no swim stop, and the food comes to the guests while the boat is moving.</p></li></ul><p>A custom charter can be shaped differently. If you want a swim, a seated meal and speeches, say so when you enquire and ask how long the crew would allow.</p><h2>2. Put two times on the invitation</h2><p>Guests need a boarding time and a departure time, and they should not be the same. Make the boarding time the prominent one.</p><p>This matters more than it does on land. Under the charter terms, guests arriving late does not automatically extend the charter or lead to a refund, so time lost at the marina usually comes out of the party. Boarding is at Marina Mirage Seaworld Drive, Main Beach. The <a href="/boattime-news/getting-to-marina-mirage-a-departure-day-guide">departure day guide</a> covers parking and drop-off, and is worth sending with the invitation.</p><h2>3. Keep the first half hour empty</h2><p>People will look around before they do anything else. They find the bar, walk the decks, take photographs and work out where their friends are standing. Nothing you schedule in that window will have their attention.</p><p>Plan a first drink and leave it there. Any welcome should be one sentence long and come after the crew''s safety briefing.</p><h2>4. Give the food its own slot</h2><p>How the food is served decides how much time it takes.</p><ul><li><p><strong>Roving canapés</strong> can run across most of the charter, because nobody has to stop what they are doing.</p></li><li><p><strong>A buffet</strong> needs a window when the boat is settled and everyone eats. On a day charter, that sits well after the swim.</p></li></ul><p>The menu and final numbers are due three weeks before the event, so the food slot is one of the first lines of the run sheet to lock in. The <a href="/boattime-news/food-and-drink-on-a-private-charter-how-the-bar-and-the-menu-work">food and drink guide</a> explains the formats.</p><h2>5. Put the speeches in the middle</h2><p>Too early and people are still arriving in their own heads. Too late and they are looking for their shoes. The middle of the charter, with drinks topped up, is the dependable place.</p><p>On an evening charter, look up the sunset time for your date and keep the speeches clear of it. Nobody listens to a toast with their back to the sky everyone else is photographing. Do it before, while the light is still good, or after, when the boat has turned for the city lights.</p><p>Both vessels have flat-screen televisions and audio throughout. If you need a microphone, a slideshow or a particular song at a particular moment, tell the team when you enquire and name one guest to run it on the day.</p><h2>6. Plan the last half hour</h2><p>The return is part of the party. Use it for a last drink, a group photograph and the cake if you have arranged one with the caterer.</p><p>Then have the lifts sorted. Everyone steps off at the same moment, so book maxi taxis for after the return time rather than exactly on it: the terms note that departure and return times can be affected by operations, weather or safety.</p><h2>Two sample run sheets</h2><p>These are planning examples, not a fixed itinerary. The skipper sets the route and the timing on the day.</p><p><strong>A four hour island day, leaving at 12pm</strong></p><ul><li><p><strong>Before 12pm:</strong> guests board, safety briefing, first drink</p></li><li><p><strong>12pm:</strong> depart Marina Mirage and cruise out</p></li><li><p><strong>1pm:</strong> anchor, swim and time on the water</p></li><li><p><strong>2pm:</strong> barbecue buffet</p></li><li><p><strong>3pm:</strong> speeches or cake, then the cruise home</p></li><li><p><strong>4pm:</strong> back at the marina</p></li></ul><p><strong>A three hour evening, leaving at 5pm</strong></p><ul><li><p><strong>Before 5pm:</strong> guests board, safety briefing, first drink</p></li><li><p><strong>5pm:</strong> depart and cruise north, first canapés</p></li><li><p><strong>6pm:</strong> speeches, placed before or after sunset for your date</p></li><li><p><strong>7pm:</strong> city lights on the southern Broadwater, music up</p></li><li><p><strong>8pm:</strong> back at the marina</p></li></ul><p>Send your version to the team before the day. They will tell you what will not fit, which is the most useful thing a run sheet can learn.</p><h2>Frequently asked questions</h2><h3>How long is a typical charter?</h3><p>Boattime''s evening cocktails and canapés charter runs for three hours from 5pm, and the midday island day has a minimum run time of four hours. Custom charters are quoted on the hours you need.</p><h3>Can we extend the charter on the day?</h3><p>Do not plan on it. Changes to a charter''s duration are requested in writing, depend on availability and approval, and can carry extra charges. If you think you will want longer, book longer.</p><h3>What happens if guests arrive late?</h3><p>The vessel works to the agreed boarding time. Late arrival does not automatically extend the charter or entitle you to a refund, so set the boarding time with some room in it.</p><h3>When should we do the speeches?</h3><p>Around the middle of the charter, after the first round of food. On an evening charter, keep them clear of the sunset itself.</p><h3>Do we need a run sheet for a small group?</h3><p>Not if you are booking seats. The <a href="/luxury-broadwater-cruise">Luxury Scenic Sunset Cruise</a> has its own schedule: it sails on Saturdays and Sundays at 5pm for two and a half hours, so all you plan is getting there.</p><h2>Start with the finish time</h2><p>Decide when people need to be back on land and work backwards. Then send the date, the rough guest count and the hours you have in mind through the <a href="/private-yacht-charter">private yacht charter</a> page.</p>',
+  ARRAY['Charter']::text[],
+  ARRAY['run sheet', 'party planning', 'event planning', 'charter', 'gold coast', 'broadwater']::text[],
+  ARRAY['Article', 'FAQPage']::text[]
+)
+on conflict (slug) do nothing;
