@@ -468,3 +468,28 @@ crew would run those hours.
 wedding page says "Overnight Currently Unavailable", while the private and
 corporate charter pages, the vessel page and four live articles still offer 22
 overnight guests. That needs one answer from the owner first.
+
+## Added 19 December 2026: what to wear on a boat
+
+`what-to-wear-on-a-boat-a-guests-guide-by-time-of-day` is for the guest, not
+the host. Eight live articles tell a host to think about shoes and clothes;
+none answers the guest who has the invitation and the question.
+
+Head terms: Search Console could not be read on 19 December (Windsor has
+paused every read on its Free plan, tenth run), so the check used the 11
+November pull and the 30 November read of the Search Console screen. None of
+the money pages' queries appears in the title, H1 or slug. It links to
+`/private-yacht-charter` and `/luxury-broadwater-cruise` in paragraph two.
+
+Its facts: the step up from the marina, the covered decks and interiors, the
+Wavebreak Island swim stop on day charters and the evening route from
+`lib/faqs.ts`; the cooler evening and the glare on the way out from the live
+sunset cruise article; the sunset cruise's days, time and length from Rezdy
+`P4APMF`, read 19 December. The clothing advice is general advice and is
+written as advice. No price, no count, no rating.
+
+**Two for the owner before this is published.** No page on this site states a
+dress code or a shoe rule, so the article says Boattime does not publish one:
+if either vessel has a shoes-off or no-heels rule, the article should state
+it. And say whether towels are supplied on a day charter; the article tells
+guests to bring one.
