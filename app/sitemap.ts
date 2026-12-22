@@ -45,6 +45,7 @@ const staticRoutes: Array<{
   { path: '/about', lastModified: '2026-10-23', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/yacht-charter-menus', lastModified: '2026-10-23', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/tickets', lastModified: '2026-10-13', changeFrequency: 'monthly', priority: 0.7 },
+  { path: '/gift-cards', lastModified: '2026-12-22', changeFrequency: 'monthly', priority: 0.7 },
   { path: '/boattime-news', lastModified: '2026-10-13', changeFrequency: 'daily', priority: 0.7 },
   { path: '/humpbackhelitours', lastModified: '2026-10-23', changeFrequency: 'monthly', priority: 0.6 },
   { path: '/gallery', lastModified: '2026-10-27', changeFrequency: 'monthly', priority: 0.5 },

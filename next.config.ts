@@ -202,7 +202,11 @@ const nextConfig: NextConfig = {
     ],
   },
   async redirects() {
-    return OLD_SITE_REDIRECTS.map((r) => ({ ...r, permanent: true }));
+    return [
+      ...OLD_SITE_REDIRECTS.map((r) => ({ ...r, permanent: true })),
+      // short link for Instagram bios, emails and ads; temporary so it can point elsewhere later
+      { source: '/gift', destination: '/gift-cards', permanent: false },
+    ];
   },
 };
 

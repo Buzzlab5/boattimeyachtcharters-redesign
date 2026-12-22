@@ -1459,3 +1459,24 @@ Sejak PR #46, halaman `/buffet-dinner-and-lunch-cruise` menjual dinner Sabtu 12 
 **Mematikan lagi (20 Des):** kembalikan `dining: true` pada `buffet-dinner-lunch` dan syarat `DINING_CRUISES_AVAILABLE` pada kartu "Dining Cruises".
 
 **Selesai bila:** `npm run build` lolos; di dev server link "Buffet Dinner & Lunch Cruise" muncul di dropdown Experiences dan di halaman Mermaid Spirit, link Chef's Table tetap tidak muncul, tidak ada error di console.
+
+---
+
+## Halaman Gift Cards (Natal + school holidays) — 22 Desember 2026
+
+**Status: SELESAI di kode (22 Des 2026), belum di-push. Disetujui pemilik situs dengan embed Rezdy dan 3 poster kampanye.**
+
+**Permintaan (Tony, 22 Des):** link langsung ke gift certificates di website, tersambung ke Rezdy, untuk post Natal (whale / sunset), email Instantly, dan iklan school holidays.
+
+**Yang dibuat:**
+- Halaman `/gift-cards` (`app/gift-cards/page.tsx` + `components/GiftCardsPage.tsx`): hero (Sunset dari $79, Whale dari $69, dikirim via email, link kecil ke `/tickets`), lalu switcher Sunset / Whale (`components/GiftCardSwitcher.tsx`, satu kartu tampil sekaligus supaya pengunjung tahu ada dua pilihan), masing-masing berisi poster kampanye di samping widget gift card Rezdy:
+  - Sunset: `rezdy.com/472943/gift-card-luxury-broadwater-sunset-cruise`
+  - Whale: `rezdy.com/502938/gift-card-luxury-whale-watching`
+- FAQ singkat (cara pengiriman, cara memilih tanggal, jadwal sunset, musim whale Mei – November) + form enquiry standar.
+- Link pendek `/gift` → `/gift-cards` (redirect sementara, `next.config.ts`).
+- Bagian pembuka di bawah hero: dua poster hook kampanye ("Still haven't got them a gift?" dan "Christmas Gift Card"), bisa diklik ke switcher. Hook dan switcher satu bagian putih tanpa jeda; seluruh halaman terang (tanpa zigzag navy). Poster di `public/gift-cards/`; "Christmas Gift Card" juga jadi gambar preview saat link dibagikan (OG image).
+- Masuk `app/sitemap.ts`. CSS: `.gc-pair` / `.gc-poster` di `components/site/site.css`.
+
+**Tidak dibuat:** kotak promo di halaman Whale/Sunset, link di menu atas, widget katalog tiket di halaman ini (cukup link ke `/tickets`), masa berlaku voucher (belum dikonfirmasi).
+
+**Setelah Natal:** ganti teks hero (eyebrow "Christmas gift cards") untuk kampanye school holidays.
