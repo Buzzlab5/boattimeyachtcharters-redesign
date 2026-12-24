@@ -8,10 +8,10 @@ const TITLE = 'Cruise Gift Cards Gold Coast';
 const DESCRIPTION =
   'Give a Sunset Cruise from $79 or Whale Watching from $69. Gold Coast cruise gift cards, sent by email in minutes. They choose the date.';
 const IMAGE = {
-  url: '/gift-cards/christmas-gift-card.jpg',
+  url: '/gift-cards/gift-card.jpg',
   width: 1080,
   height: 1350,
-  alt: 'Boattime Christmas gift card: Sunset Cruise from $79, Whale Watching from $69',
+  alt: 'Boattime gift card: Sunset Cruise from $79, Whale Watching from $69',
 };
 
 export const metadata: Metadata = {
