@@ -36,7 +36,7 @@ export default function GiftCardsPage() {
       <PageHero
         image="/luxury-scenic-sunset-cruise/sunset-cruise-6.jpeg"
         imageAlt="Boattime superyacht cruising at sunset on the Gold Coast"
-        eyebrow="Christmas gift cards"
+        eyebrow="Gift cards"
         title={
           <>
             Give them a day <em>on the water</em>
