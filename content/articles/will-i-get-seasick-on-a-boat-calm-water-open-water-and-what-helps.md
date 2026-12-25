@@ -126,7 +126,7 @@ time.
 That is a question for a pharmacist, who can match it to you. If you do
 take one, take it before you board.
 
-### Where is the best place to sit?
+### Where should I sit?
 
 Outside, low down and near the middle of the boat, facing forward.
 
